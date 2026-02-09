@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine Surprise 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+            text-align: center;
+            color: #fff;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            background: #ff4b5c;
+            color: white;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #ff1e38;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        input {
+            padding: 10px;
+            border-radius: 20px;
+            border: none;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 20px;
+            margin-top: 20px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.6);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="step1">
+    <h1>🌸 Welcome My Love 🌸</h1>
+    <p>Close your eyes… imagine us together 💕</p>
+    <button onclick="nextStep(1)">Continue 💖</button>
+</div>
+
+<div class="container hidden" id="step2">
+    <h1>💌 A Question For You</h1>
+    <p>What is my nickname for you? 😘</p>
+    <input type="text" id="answer">
+    <br>
+    <button onclick="nextStep(2)">Next 💕</button>
+</div>
+
+<div class="container hidden" id="step3">
+    <h1>🌹 One Last Thing 🌹</h1>
+    <p>No matter your answer…</p>
+    <h2>I choose YOU. Always. ❤️</h2>
+
+    <!-- REPLACE photo.jpg with your photo -->
+    <img src="photo.jpg" alt="Our Photo">
+
+    <p>
+        Happy Valentine’s Day my love 💘<br>
+        Thank you for being my heart, my smile, my everything.
+    </p>
+</div>
+
+<script>
+    function nextStep(step) {
+        document.getElementById("step" + step).classList.add("hidden");
+        document.getElementById("step" + (step + 1)).classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>
